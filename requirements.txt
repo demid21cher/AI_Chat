@@ -8,3 +8,4 @@ groq
 # Configuration
 pydantic-settings
 python-dotenv
+pydantic

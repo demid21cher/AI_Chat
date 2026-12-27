@@ -1,0 +1,8 @@
+.venv
+.env
+__pycache__/
+*.pyc
+requirements-lock.txt
+.idea
+.xml
+.iml

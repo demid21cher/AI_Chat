@@ -8,6 +8,8 @@ class Settings(BaseSettings):
 
     GROQ_API_KEY: str
     GROQ_MODEL: str
+    GROQ_TIMEOUT: float
+    GROQ_MAX_RETRIES: int
 
     model_config = SettingsConfigDict(
         env_file=".env",
