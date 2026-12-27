@@ -1,0 +1,10 @@
+# Backend
+fastapi
+uvicorn[standard]
+
+# AI Integration
+groq
+
+# Configuration
+pydantic-settings
+python-dotenv

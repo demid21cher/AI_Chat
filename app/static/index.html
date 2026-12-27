@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <main class="chat-container">
+        <header class="chat-header">
+            <h1>AI Chat</h1>
+            <p>Powered by Groq AI</p>
+        </header>
+
+        <section id="messages" class="messages">
+            <div class="message assistant">
+                Привіт! Чим можу допомогти?
+            </div>
+        </section>
+
+        <form id="chat-form" class="chat-form">
+            <input
+                type="text"
+                id="message-input"
+                placeholder="Напиши повідомлення..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit">Надіслати</button>
+        </form>
+    </main>
+
+    <script src="/static/js/scripts.js"></script>
+</body>
+</html>
